@@ -15,3 +15,7 @@ Digispark.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/boss-dr-202-backlight-sync-pulse/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
